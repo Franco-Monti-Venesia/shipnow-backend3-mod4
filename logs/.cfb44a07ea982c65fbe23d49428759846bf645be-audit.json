@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\franc\\OneDrive\\Desktop\\shipnow-backend3-mod4\\shipnow-refactored\\logs\\.cfb44a07ea982c65fbe23d49428759846bf645be-audit.json",
+    "files": [
+        {
+            "date": 1786147523181,
+            "name": "C:\\Users\\franc\\OneDrive\\Desktop\\shipnow-backend3-mod4\\shipnow-refactored\\logs\\exceptions-2026-08-07.log",
+            "hash": "b1a118164c41c49a32d1e2aed660a23513fb761a8325633ab5049f6ccecd9f58"
+        }
+    ],
+    "hashType": "sha256"
+}
